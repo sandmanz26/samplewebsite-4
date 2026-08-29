@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	  Shared container so the share extension and the app read and write the
+	  same library. Turn on App Groups for both targets under Signing &
+	  Capabilities; until then the app falls back to its own container (see
+	  AppGroup.swift) and still runs.
+	-->
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<string>group.com.clipfast.shared</string>
+	</array>
+</dict>
+</plist>

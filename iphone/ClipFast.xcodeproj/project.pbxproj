@@ -1,0 +1,510 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CF0000000000000000000024 /* ClipFastApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000023 /* ClipFastApp.swift */; };
+		CF0000000000000000000027 /* ClipItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000026 /* ClipItem.swift */; };
+		CF000000000000000000002B /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF000000000000000000002A /* AppGroup.swift */; };
+		CF000000000000000000002E /* ClipboardStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF000000000000000000002D /* ClipboardStore.swift */; };
+		CF0000000000000000000031 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000030 /* Persistence.swift */; };
+		CF0000000000000000000034 /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000033 /* Preferences.swift */; };
+		CF0000000000000000000038 /* ClipFastIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000037 /* ClipFastIntents.swift */; };
+		CF000000000000000000003A /* SnippetEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000039 /* SnippetEntity.swift */; };
+		CF000000000000000000003D /* ClipRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF000000000000000000003C /* ClipRowView.swift */; };
+		CF000000000000000000003F /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF000000000000000000003E /* HistoryView.swift */; };
+		CF0000000000000000000041 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000040 /* RootView.swift */; };
+		CF0000000000000000000043 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000042 /* SettingsView.swift */; };
+		CF0000000000000000000045 /* SnippetEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000044 /* SnippetEditorView.swift */; };
+		CF0000000000000000000047 /* SnippetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000046 /* SnippetsView.swift */; };
+		CF0000000000000000000028 /* ClipItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000026 /* ClipItem.swift */; };
+		CF000000000000000000002C /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF000000000000000000002A /* AppGroup.swift */; };
+		CF000000000000000000002F /* ClipboardStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF000000000000000000002D /* ClipboardStore.swift */; };
+		CF0000000000000000000032 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000030 /* Persistence.swift */; };
+		CF0000000000000000000035 /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000033 /* Preferences.swift */; };
+		CF0000000000000000000049 /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000048 /* ShareViewController.swift */; };
+		CF000000000000000000001E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CF000000000000000000001D /* Assets.xcassets */; };
+		CF0000000000000000000013 /* ClipFastShare.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000005 /* ClipFastShare.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CF0000000000000000000012 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CF0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CF0000000000000000000003;
+			remoteInfo = ClipFastShare;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CF000000000000000000000D /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CF0000000000000000000013 /* ClipFastShare.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		CF0000000000000000000004 /* ClipFast.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClipFast.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF0000000000000000000005 /* ClipFastShare.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ClipFastShare.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF0000000000000000000023 /* ClipFastApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipFastApp.swift; sourceTree = "<group>"; };
+		CF0000000000000000000026 /* ClipItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipItem.swift; sourceTree = "<group>"; };
+		CF000000000000000000002A /* AppGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroup.swift; sourceTree = "<group>"; };
+		CF000000000000000000002D /* ClipboardStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardStore.swift; sourceTree = "<group>"; };
+		CF0000000000000000000030 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		CF0000000000000000000033 /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
+		CF0000000000000000000037 /* ClipFastIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipFastIntents.swift; sourceTree = "<group>"; };
+		CF0000000000000000000039 /* SnippetEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnippetEntity.swift; sourceTree = "<group>"; };
+		CF000000000000000000003C /* ClipRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipRowView.swift; sourceTree = "<group>"; };
+		CF000000000000000000003E /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		CF0000000000000000000040 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		CF0000000000000000000042 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		CF0000000000000000000044 /* SnippetEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnippetEditorView.swift; sourceTree = "<group>"; };
+		CF0000000000000000000046 /* SnippetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnippetsView.swift; sourceTree = "<group>"; };
+		CF0000000000000000000048 /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
+		CF000000000000000000001D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CF000000000000000000001F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CF0000000000000000000020 /* ClipFast.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ClipFast.entitlements; sourceTree = "<group>"; };
+		CF0000000000000000000021 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CF0000000000000000000022 /* ClipFastShare.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ClipFastShare.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CF000000000000000000000B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF000000000000000000000F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CF0000000000000000000006 = {
+			isa = PBXGroup;
+			children = (
+				CF0000000000000000000008 /* ClipFast */,
+				CF0000000000000000000009 /* ClipFastShare */,
+				CF0000000000000000000007 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CF0000000000000000000007 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CF0000000000000000000004 /* ClipFast.app */,
+				CF0000000000000000000005 /* ClipFastShare.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CF0000000000000000000008 /* ClipFast */ = {
+			isa = PBXGroup;
+			children = (
+				CF0000000000000000000023 /* ClipFastApp.swift */,
+				CF0000000000000000000025 /* Models */,
+				CF0000000000000000000029 /* Store */,
+				CF0000000000000000000036 /* Intents */,
+				CF000000000000000000003B /* UI */,
+				CF000000000000000000001D /* Assets.xcassets */,
+				CF000000000000000000001F /* Info.plist */,
+				CF0000000000000000000020 /* ClipFast.entitlements */,
+			);
+			path = ClipFast;
+			sourceTree = "<group>";
+		};
+		CF0000000000000000000025 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CF0000000000000000000026 /* ClipItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CF0000000000000000000029 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				CF000000000000000000002A /* AppGroup.swift */,
+				CF000000000000000000002D /* ClipboardStore.swift */,
+				CF0000000000000000000030 /* Persistence.swift */,
+				CF0000000000000000000033 /* Preferences.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		CF0000000000000000000036 /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				CF0000000000000000000037 /* ClipFastIntents.swift */,
+				CF0000000000000000000039 /* SnippetEntity.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		CF000000000000000000003B /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				CF000000000000000000003C /* ClipRowView.swift */,
+				CF000000000000000000003E /* HistoryView.swift */,
+				CF0000000000000000000040 /* RootView.swift */,
+				CF0000000000000000000042 /* SettingsView.swift */,
+				CF0000000000000000000044 /* SnippetEditorView.swift */,
+				CF0000000000000000000046 /* SnippetsView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		CF0000000000000000000009 /* ClipFastShare */ = {
+			isa = PBXGroup;
+			children = (
+				CF0000000000000000000048 /* ShareViewController.swift */,
+				CF0000000000000000000021 /* Info.plist */,
+				CF0000000000000000000022 /* ClipFastShare.entitlements */,
+			);
+			path = ClipFastShare;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CF0000000000000000000002 /* ClipFast */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF0000000000000000000015 /* Build configuration list for PBXNativeTarget "ClipFast" */;
+			buildPhases = (
+				CF000000000000000000000A /* Sources */,
+				CF000000000000000000000B /* Frameworks */,
+				CF000000000000000000000C /* Resources */,
+				CF000000000000000000000D /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CF0000000000000000000011 /* PBXTargetDependency */,
+			);
+			name = ClipFast;
+			productName = ClipFast;
+			productReference = CF0000000000000000000004 /* ClipFast.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CF0000000000000000000003 /* ClipFastShare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF0000000000000000000016 /* Build configuration list for PBXNativeTarget "ClipFastShare" */;
+			buildPhases = (
+				CF000000000000000000000E /* Sources */,
+				CF000000000000000000000F /* Frameworks */,
+				CF0000000000000000000010 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClipFastShare;
+			productName = ClipFastShare;
+			productReference = CF0000000000000000000005 /* ClipFastShare.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CF0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					CF0000000000000000000002 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					CF0000000000000000000003 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = CF0000000000000000000014 /* Build configuration list for PBXProject "ClipFast" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CF0000000000000000000006;
+			productRefGroup = CF0000000000000000000007 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CF0000000000000000000002 /* ClipFast */,
+				CF0000000000000000000003 /* ClipFastShare */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CF000000000000000000000C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF000000000000000000001E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF0000000000000000000010 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CF000000000000000000000A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF0000000000000000000024 /* ClipFastApp.swift in Sources */,
+				CF0000000000000000000027 /* ClipItem.swift in Sources */,
+				CF000000000000000000002B /* AppGroup.swift in Sources */,
+				CF000000000000000000002E /* ClipboardStore.swift in Sources */,
+				CF0000000000000000000031 /* Persistence.swift in Sources */,
+				CF0000000000000000000034 /* Preferences.swift in Sources */,
+				CF0000000000000000000038 /* ClipFastIntents.swift in Sources */,
+				CF000000000000000000003A /* SnippetEntity.swift in Sources */,
+				CF000000000000000000003D /* ClipRowView.swift in Sources */,
+				CF000000000000000000003F /* HistoryView.swift in Sources */,
+				CF0000000000000000000041 /* RootView.swift in Sources */,
+				CF0000000000000000000043 /* SettingsView.swift in Sources */,
+				CF0000000000000000000045 /* SnippetEditorView.swift in Sources */,
+				CF0000000000000000000047 /* SnippetsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF000000000000000000000E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF0000000000000000000028 /* ClipItem.swift in Sources */,
+				CF000000000000000000002C /* AppGroup.swift in Sources */,
+				CF000000000000000000002F /* ClipboardStore.swift in Sources */,
+				CF0000000000000000000032 /* Persistence.swift in Sources */,
+				CF0000000000000000000035 /* Preferences.swift in Sources */,
+				CF0000000000000000000049 /* ShareViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CF0000000000000000000011 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CF0000000000000000000003 /* ClipFastShare */;
+			targetProxy = CF0000000000000000000012 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CF0000000000000000000017 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = NO;
+			};
+			name = Debug;
+		};
+		CF0000000000000000000018 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CF0000000000000000000019 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ClipFast/ClipFast.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ClipFast/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.clipfast.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CF000000000000000000001A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ClipFast/ClipFast.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ClipFast/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.clipfast.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CF000000000000000000001B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ClipFastShare/ClipFastShare.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ClipFastShare/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.clipfast.ios.share;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CF000000000000000000001C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ClipFastShare/ClipFastShare.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ClipFastShare/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.clipfast.ios.share;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CF0000000000000000000014 /* Build configuration list for PBXProject "ClipFast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF0000000000000000000017 /* Debug */,
+				CF0000000000000000000018 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CF0000000000000000000015 /* Build configuration list for PBXNativeTarget "ClipFast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF0000000000000000000019 /* Debug */,
+				CF000000000000000000001A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CF0000000000000000000016 /* Build configuration list for PBXNativeTarget "ClipFastShare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF000000000000000000001B /* Debug */,
+				CF000000000000000000001C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CF0000000000000000000001 /* Project object */;
+}
