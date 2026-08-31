@@ -1,0 +1,11 @@
+{
+  "name": "VectorLab",
+  "main": "dist/code.js",
+  "ui": "dist/index.html",
+  "api": "1.0.0",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["https://staticimgly.com"]
+  }
+}
