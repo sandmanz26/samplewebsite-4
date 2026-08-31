@@ -3,6 +3,11 @@
 A no-backend web toolkit for designers: PNG → SVG, background removal, and
 AI/PDF → SVG. Everything runs client-side — nothing is uploaded anywhere.
 
+A companion Figma plugin bringing these same three tools into Figma itself
+lives on the
+[`vectorlab-figma-plugin`](https://github.com/sandmanz26/samplewebsite-4/tree/vectorlab-figma-plugin)
+branch.
+
 ## Tools
 
 - **PNG → SVG** (`src/tools/PngToSvgTool.tsx`) — raster-to-vector tracing via
@@ -66,11 +71,22 @@ serves static files (no server-side code exists).
   library (imagetracerjs, background-removal + onnxruntime-web, pdf.js).
   They're lazy-loaded per tab in `App.tsx` so visiting one tool doesn't
   download all three.
+- **`onnxruntime-web` alias in `vite.config.ts`.** Its default ESM export
+  resolves to a "bundle" variant that embeds a ~24 MB WASM binary directly
+  in the JS, for bundler consumers who don't configure a custom WASM path.
+  `@imgly/background-removal` always overrides `ort.env.wasm.wasmPaths` to
+  its own CDN before initializing, so that embedded copy is never actually
+  used — it was pure dead weight sitting in every build's `dist/`. Aliasing
+  to the non-"bundle" variant (which fetches its WASM by URL instead of
+  embedding it) dropped the built `dist/` from ~27 MB to ~4.3 MB with no
+  behavior change; found this while building the companion
+  [Figma plugin](https://github.com/sandmanz26/samplewebsite-4/tree/vectorlab-figma-plugin),
+  where the same embedded binary made an early single-file build 128 MB.
 
 ## Verification
 
 - `npx tsc -b` passes.
-- `npm run build` produces a clean static bundle.
+- `npm run build` produces a clean static bundle (~4.3 MB `dist/`).
 - `npm audit` reports 0 vulnerabilities.
 - End-to-end smoke-tested in headless Chromium: uploaded a generated PNG
   through PNG → SVG and confirmed a traced `<svg>` renders; uploaded a
